@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book Swap (Book Shopper / Book Swapper) — Privacy Policy, Terms of Service, and EULA." />
+  <title>Book Swap — Privacy, Terms & EULA</title>
+
+  <style>
+    :root{
+      --bg:#070b14;
+      --panel:#0d1424;
+      --card:#0f1a2f;
+      --text:#eaf0ff;
+      --muted:#9fb0d0;
+      --accent:#7c5cff;
+      --accent2:#20d3a7;
+      --border:rgba(255,255,255,.12);
+      --shadow:0 18px 55px rgba(0,0,0,.45);
+      --radius:18px;
+      --max:980px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1100px 650px at 15% 12%, rgba(124,92,255,.22), transparent 60%),
+        radial-gradient(900px 600px at 85% 22%, rgba(32,211,167,.18), transparent 62%),
+        linear-gradient(180deg, var(--bg) 0%, #080d18 60%, var(--bg) 100%);
+      line-height:1.6;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .container{ max-width:var(--max); margin:0 auto; padding:0 20px; }
+
+    /* Top bar */
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(12px);
+      background: rgba(7,11,20,.72);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:14px; }
+    .brand{ display:flex; align-items:center; gap:10px; font-weight:950; letter-spacing:.2px; }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 10px 30px rgba(124,92,255,.22);
+      display:grid; place-items:center;
+      font-weight:1000;
+      color:#06101f;
+      user-select:none;
+    }
+    .tabs{ display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; }
+    .tab{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.05);
+      color:var(--muted);
+      font-weight:850;
+      font-size:13px;
+      cursor:pointer;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      white-space:nowrap;
+    }
+    .tab:hover{ transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.24); color:var(--text);} 
+    .tab.active{
+      color:#06101f;
+      border:none;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+
+    /* Layout */
+    header.hero{ padding:34px 0 14px; }
+    .badge{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color:var(--muted);
+      font-weight:850;
+      font-size:13px;
+      width:fit-content;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: var(--accent2);
+      box-shadow: 0 0 0 5px rgba(32,211,167,.18);
+    }
+    h1{ margin:14px 0 8px; font-size: clamp(26px, 3.2vw, 40px); letter-spacing:-.6px; line-height:1.12; }
+    .sub{ margin:0; color:var(--muted); max-width: 80ch; }
+
+    .card{
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      border-radius: var(--radius);
+      padding:18px;
+      box-shadow: 0 14px 40px rgba(0,0,0,.22);
+    }
+
+    .meta-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+    .pill{
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color:var(--muted);
+      font-weight:800;
+      font-size:12px;
+    }
+
+    .content{ padding:14px 0 40px; }
+    .doc{
+      white-space: pre-wrap;
+      font-size: 14px;
+      color: rgba(234,240,255,.92);
+    }
+
+    .footer{
+      border-top:1px solid rgba(255,255,255,.08);
+      padding:20px 0 28px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .footer a{ text-decoration:underline; text-underline-offset:3px; }
+
+    @media (max-width: 760px){
+      .tabs{ justify-content:flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#" aria-label="Book Swap Legal Home">
+          <div class="logo">BS</div>
+          <div>Book Swap Legal</div>
+        </a>
+        <div class="tabs" role="tablist" aria-label="Legal pages">
+          <button class="tab active" id="tab-privacy" role="tab" aria-selected="true" aria-controls="panel" data-doc="privacy">Privacy Policy</button>
+          <button class="tab" id="tab-tos" role="tab" aria-selected="false" aria-controls="panel" data-doc="tos">Terms of Service</button>
+          <button class="tab" id="tab-eula" role="tab" aria-selected="false" aria-controls="panel" data-doc="eula">EULA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="badge"><span class="dot"></span> Book Swap / Book Shopper / Book Swapper</div>
+      <h1>Privacy Policy, Terms of Service, and EULA</h1>
+      <p class="sub">Use the tabs to view each legal document. Contact: <a href="mailto:support@sellmybooks.shop" style="text-decoration:underline; text-underline-offset:3px;">support@sellmybooks.shop</a></p>
+      <div class="meta-row" aria-label="Highlights">
+        <span class="pill">18+ only</span>
+        <span class="pill">No payments facilitated</span>
+        <span class="pill">No commissions</span>
+        <span class="pill">NJ law & venue</span>
+        <span class="pill">AAA/JAMS arbitration</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="container">
+      <div class="card" role="tabpanel" id="panel" aria-labelledby="tab-privacy">
+        <div class="doc" id="doc"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+      <div>© <span id="year"></span> Book Swap (Book Shopper / Book Swapper). All rights reserved.</div>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="mailto:support@sellmybooks.shop">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Insert your dates here if you want them displayed inside each doc.
+    const LAST_UPDATED = "[Insert Date]";
+
+    // Source text provided by you (used verbatim, with minimal formatting). 
+    // We split it into Privacy / TOS / EULA for user-friendly navigation,
+    // while keeping the content aligned with your master text.
+
+    const MASTER_TEXT = `Book Swap, also known as Book Shopper and Book Swapper (“Book Swap,” “we,” “us,” or “our”), provides a peer-to-peer marketplace platform that allows users to browse, list, and purchase used books. By accessing or using the Book Swap mobile application or related services (the “Platform”), you agree to be bound by this Agreement. If you do not agree, you must not use the Platform.
+
+The Platform is intended solely for users who are eighteen (18) years of age or older. Users may browse listings without creating an account; however, an account is required to post listings or communicate with other users. You are responsible for maintaining the confidentiality of your account and for all activity conducted through it.
+
+Book Swap is a technology platform only. Book Swap does not sell books, does not process or facilitate payments, does not handle refunds, does not escrow funds, and does not receive commissions or financial benefit from user transactions. All transactions occur directly between users, and users assume all risks associated with buying or selling books. Prices are set solely by sellers.
+
+Users who post books act as independent sellers and are solely responsible for the accuracy of listings, pricing, legality of items, fulfillment, delivery, and compliance with applicable laws. Sellers must not list illegal, stolen, counterfeit, or misrepresented items. Book Swap does not guarantee sales, buyer performance, or listing visibility.
+
+Book Swap reserves the right, at its sole discretion, to remove listings, suspend accounts, or permanently ban users or repeat offenders for violations of this Agreement or harmful conduct.
+
+Book Swap grants users a limited, non-exclusive, non-transferable, revocable license to use the Platform for personal, non-commercial purposes. Users may not copy, modify, distribute, reverse engineer, or exploit any part of the Platform. All intellectual property rights remain the exclusive property of Book Swap.
+
+The Platform is provided “as is” and “as available,” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement. To the maximum extent permitted by law, Book Swap shall not be liable for any indirect, incidental, consequential, special, or punitive damages arising from Platform use or user transactions.
+
+Any dispute arising out of or relating to the Platform or this Agreement shall be resolved by binding arbitration administered by AAA or JAMS in the State of New Jersey, except that either party may bring an individual claim in small claims court. Users waive the right to participate in any class action, class arbitration, or representative proceeding. This Agreement is governed by the laws of the State of New Jersey, and any permitted court proceedings shall take place exclusively in New Jersey.
+
+Book Swap may modify this Agreement at any time by providing notice. Continued use of the Platform after notice constitutes acceptance of the updated terms.
+
+Book Swap collects limited personal information necessary to operate the Platform, including account information, listing details, user messages, and basic device or usage data. Book Swap does not collect payment information, banking data, government-issued identification, or precise location data. Information is used solely to operate, maintain, secure, and improve the Platform, enforce policies, and communicate with users. Book Swap does not sell or rent personal data. Information may be shared only to comply with legal obligations, enforce this Agreement, or support Platform functionality through service providers. Users are responsible for information they choose to share publicly in listings or messages. Data is retained only as long as necessary for Platform operations or legal compliance. Users may request account deletion by contacting support@sellmybooks.shop. Reasonable safeguards are used to protect data, though no system can be guaranteed secure. The Platform is not intended for minors, and Book Swap does not knowingly collect data from individuals under eighteen (18) years of age.
+
+Questions, legal notices, or privacy requests may be directed to support@sellmybooks.shop.`;
+
+    // Privacy-only view (privacy paragraphs only) — derived from the same text so it's consistent.
+    const PRIVACY_TEXT = `Privacy Policy (Last Updated: ${LAST_UPDATED})\n\n` +
+`Book Swap, also known as Book Shopper and Book Swapper (“Book Swap,” “we,” “us,” or “our”), provides a peer-to-peer marketplace platform that allows users to browse, list, and purchase used books. This Privacy Policy explains how we collect, use, and protect information when you use the Platform.\n\n` +
+`Book Swap collects limited personal information necessary to operate the Platform, including account information, listing details, user messages, and basic device or usage data. Book Swap does not collect payment information, banking data, government-issued identification, or precise location data.\n\n` +
+`Information is used solely to operate, maintain, secure, and improve the Platform, enforce policies, and communicate with users. Book Swap does not sell or rent personal data. Information may be shared only to comply with legal obligations, enforce this Agreement, or support Platform functionality through service providers.\n\n` +
+`Users are responsible for information they choose to share publicly in listings or messages. Data is retained only as long as necessary for Platform operations or legal compliance. Users may request account deletion by contacting support@sellmybooks.shop. Reasonable safeguards are used to protect data, though no system can be guaranteed secure.\n\n` +
+`The Platform is not intended for minors, and Book Swap does not knowingly collect data from individuals under eighteen (18) years of age. Questions, legal notices, or privacy requests may be directed to support@sellmybooks.shop.`;
+
+    // Terms of Service view (platform rules + arbitration, etc.) — consistent with master text.
+    const TOS_TEXT = `Terms of Service (Last Updated: ${LAST_UPDATED})\n\n` +
+`Book Swap, also known as Book Shopper and Book Swapper (“Book Swap,” “we,” “us,” or “our”), provides a peer-to-peer marketplace platform that allows users to browse, list, and purchase used books. By accessing or using the Platform, you agree to be bound by these Terms. If you do not agree, you must not use the Platform.\n\n` +
+`The Platform is intended solely for users who are eighteen (18) years of age or older. Users may browse listings without creating an account; however, an account is required to post listings or communicate with other users. You are responsible for maintaining the confidentiality of your account and for all activity conducted through it.\n\n` +
+`Book Swap is a technology platform only. Book Swap does not sell books, does not process or facilitate payments, does not handle refunds, does not escrow funds, and does not receive commissions or financial benefit from user transactions. All transactions occur directly between users, and users assume all risks associated with buying or selling books. Prices are set solely by sellers.\n\n` +
+`Users who post books act as independent sellers and are solely responsible for the accuracy of listings, pricing, legality of items, fulfillment, delivery, and compliance with applicable laws. Sellers must not list illegal, stolen, counterfeit, or misrepresented items. Book Swap does not guarantee sales, buyer performance, or listing visibility.\n\n` +
+`Book Swap reserves the right, at its sole discretion, to remove listings, suspend accounts, or permanently ban users or repeat offenders for violations of these Terms or harmful conduct.\n\n` +
+`The Platform is provided “as is” and “as available,” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement. To the maximum extent permitted by law, Book Swap shall not be liable for any indirect, incidental, consequential, special, or punitive damages arising from Platform use or user transactions.\n\n` +
+`Any dispute arising out of or relating to the Platform or these Terms shall be resolved by binding arbitration administered by AAA or JAMS in the State of New Jersey, except that either party may bring an individual claim in small claims court. Users waive the right to participate in any class action, class arbitration, or representative proceeding. These Terms are governed by the laws of the State of New Jersey, and any permitted court proceedings shall take place exclusively in New Jersey.\n\n` +
+`Book Swap may modify these Terms at any time by providing notice. Continued use of the Platform after notice constitutes acceptance of the updated terms. Questions or legal notices may be directed to support@sellmybooks.shop.`;
+
+    // EULA view (license grant + restrictions) — consistent with your master text.
+    const EULA_TEXT = `End User License Agreement (EULA) (Last Updated: ${LAST_UPDATED})\n\n` +
+`Book Swap, also known as Book Shopper and Book Swapper (“Book Swap,” “we,” “us,” or “our”), grants users a limited, non-exclusive, non-transferable, revocable license to use the Platform for personal, non-commercial purposes.\n\n` +
+`Users may not copy, modify, distribute, reverse engineer, or exploit any part of the Platform. All intellectual property rights remain the exclusive property of Book Swap.\n\n` +
+`Book Swap is a technology platform only and does not sell books, process or facilitate payments, handle refunds, escrow funds, or receive commissions or financial benefit from user transactions. All transactions occur directly between users, and users assume all risks associated with buying or selling books.\n\n` +
+`Book Swap reserves the right, at its sole discretion, to remove listings, suspend accounts, or permanently ban users or repeat offenders for violations of this EULA or harmful conduct.\n\n` +
+`The Platform is provided “as is” and “as available,” without warranties of any kind, express or implied. To the maximum extent permitted by law, Book Swap shall not be liable for any indirect, incidental, consequential, special, or punitive damages arising from Platform use or user transactions.\n\n` +
+`Any dispute arising out of or relating to the Platform or this EULA shall be resolved by binding arbitration administered by AAA or JAMS in the State of New Jersey, except that either party may bring an individual claim in small claims court. Users waive the right to participate in any class action, class arbitration, or representative proceeding. This EULA is governed by the laws of the State of New Jersey, and any permitted court proceedings shall take place exclusively in New Jersey.\n\n` +
+`Questions may be directed to support@sellmybooks.shop.`;
+
+    const DOCS = {
+      privacy: PRIVACY_TEXT,
+      tos: TOS_TEXT,
+      eula: EULA_TEXT,
+    };
+
+    const docEl = document.getElementById('doc');
+    const tabPrivacy = document.getElementById('tab-privacy');
+    const tabTos = document.getElementById('tab-tos');
+    const tabEula = document.getElementById('tab-eula');
+    const tabs = [tabPrivacy, tabTos, tabEula];
+
+    function setActive(which){
+      tabs.forEach(t => {
+        const isActive = t.dataset.doc === which;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+      docEl.textContent = DOCS[which];
+    }
+
+    tabs.forEach(t => {
+      t.addEventListener('click', () => setActive(t.dataset.doc));
+    });
+
+    // Default
+    setActive('privacy');
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
